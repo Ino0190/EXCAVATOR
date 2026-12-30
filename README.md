@@ -6,7 +6,7 @@
 
 ## 遊び方
 
-フォルダごと展開して、WebGL対応ブラウザで `index.html` を開いてください。ビルドは不要です。GitHub Pagesに手動で公開する場合は、`index.html` と同じ階層にこのフォルダの中身を置きます。リポジトリ名を `Shovel-Works` にした場合の公開先は <https://ino0190.github.io/Shovel-Works/> です。
+https://github.com/Ino0190/EXCAVATOR
 
 | 作業 | クリア条件 |
 | --- | --- |
