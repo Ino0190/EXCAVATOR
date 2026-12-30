@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#202d2e"><title>ショベルワークス | 油圧ショベル</title><link rel="stylesheet" href="style.css"></head>
+<body data-screen="menu">
+<header><span class="brand"><img src="excavator-works.svg" alt="ショベルワークス"></span><nav><button id="audio" aria-pressed="false" title="作業音">音 OFF</button><button id="camera" class="inGame" title="視点切替（C）">視点 <strong>外観</strong></button><button class="inGame" id="pause" aria-label="一時停止（Esc）">Ⅱ <span>一時停止</span></button></nav></header>
+<main>
+<canvas id="yard" tabindex="0" aria-label="油圧ショベル作業場。キーボードまたは画面のボタンで操作できます。"></canvas>
+<section id="menu" class="welcome"><div class="intro"><p class="overline">20 t 級 クローラーショベル</p><h1><img src="excavator-works.svg" alt="ショベルワークス"></h1><p class="lead">爪先を合わせて土をすくい、<br>旋回して狙った場所へ。</p>
+<div class="missions" aria-label="作業を選択"><button data-job="0" aria-pressed="true">ダンプ積み込み</button><button data-job="1" aria-pressed="false">指定区画に盛土</button><button data-job="2" aria-pressed="false">穴掘り</button></div>
+<p id="brief"></p><button class="primary" id="start">作業開始 <span aria-hidden="true">↗</span></button> <button id="watch" class="watch">▷ 自動運転を見る</button></div></section>
+<section id="hud" class="inGame" aria-label="作業状況"><div class="jobhead"><span class="overline">作業指示</span><h2 id="jobName"></h2><button id="meterButton" hidden aria-expanded="false" aria-controls="meterScreen" title="計器を拡大（M）">計器</button></div><div class="metrics"><div><small id="placedLabel">搬入量</small><strong id="placed">0.00</strong> <span id="goal"></span></div><div><small>バケット</small><strong id="load">0</strong> %</div><div><small>作業時間</small><strong id="clock">0:00</strong></div></div><div class="meter"><i id="progress"></i></div><p id="depthReadout" hidden></p><p id="hint" aria-live="polite"></p><canvas id="meterScreen" width="480" height="280" hidden aria-label="運転席の計器"></canvas></section>
+<div id="controls" class="inGame" aria-label="操作パネル"></div>
+<button id="takeover" hidden>手動に切替</button>
+<div id="dialog" hidden><section class="card" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><p class="overline" id="dialogLabel"></p><h2 id="dialogTitle"></h2><p id="dialogText"></p><p id="score" hidden></p><button class="primary" id="resume">再開</button><div class="other"><button id="retry">やり直す</button><button id="back">作業を選ぶ</button></div></section></div>
+<p id="error" hidden role="alert"></p>
+</main>
+<script src="vendor/three.min.js"></script><script src="vendor/plperson.js"></script><script src="models/excavator-21.js"></script><script src="road-truck.js"></script><script src="loose-earth.js"></script><script src="demonstration.js"></script><script src="cab-meter.js"></script><script src="operator.js"></script><script src="machine.js"></script><script src="clay.js"></script><script src="worksite.js"></script><script src="site.js"></script><script src="diesel-loop.js"></script><script src="audio.js"></script><script src="game.js"></script>
+</body></html>
