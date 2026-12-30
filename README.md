@@ -6,7 +6,7 @@
 
 ## 遊び方
 
-https://github.com/Ino0190/EXCAVATOR
+https://ino0190.github.io/EXCAVATOR/
 
 | 作業 | クリア条件 |
 | --- | --- |
