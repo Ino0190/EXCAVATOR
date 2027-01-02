@@ -96,7 +96,7 @@ function createSite(scene) {
   function board(g,text,x,y,z,w,h,ground='#204a49',ink='#fff0ce') {
     const tex=canvasTexture(512,128,ctx=>{
       ctx.fillStyle=ground;ctx.fillRect(0,0,512,128);ctx.fillStyle=ink;
-      ctx.font='bold 68px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,256,67,475);
+      ctx.font='bold 68px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(window.arcadeText(text),256,67,475);
     });
     const s=new T.Sprite(new T.SpriteMaterial({map:tex,depthWrite:false}));s.position.set(x,y,z);s.scale.set(w,h,1);g.add(s);return s;
   }

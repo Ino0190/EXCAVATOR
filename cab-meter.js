@@ -24,7 +24,7 @@ function createCabMeter(T,canvas,cab,origin){
     g.fillStyle='#17292b';g.fillRect(0,0,480,280);
     g.strokeStyle='#435a58';g.lineWidth=2;g.beginPath();g.moveTo(239,20);g.lineTo(239,256);g.moveTo(256,146);g.lineTo(461,146);g.stroke();
     const label=(str,x,y,size,color='#c0d3c5',align='left',bold=false)=>{
-      g.fillStyle=color;g.textAlign=align;g.font=(bold?'700 ':'500 ')+size+'px "Hiragino Kaku Gothic ProN",Arial,sans-serif';g.fillText(str,x,y);
+      g.fillStyle=color;g.textAlign=align;g.font=(bold?'700 ':'500 ')+size+'px "Hiragino Kaku Gothic ProN",Arial,sans-serif';g.fillText(window.arcadeText(str),x,y);
     };
     const cx=121,cy=158,r=86,from=Math.PI*.75,span=Math.PI*1.5;
     function arc(end,color){g.strokeStyle=color;g.lineWidth=11;g.beginPath();g.arc(cx,cy,r,from,from+span*end);g.stroke();}

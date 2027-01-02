@@ -137,7 +137,8 @@
     else if(s.curl<-10)hint='X でバケットを開き、土山へ';
     else if(Math.abs(p.x)<2.7 && Math.abs(p.z-5.75)<2.2)hint=p.y<=sim.height(p.x,p.z)+.09?'Z で巻く、または ← で引いてすくう':'↓ でブームを下げて爪先を土山へ';
     else hint='Q / E で「掘削」の土山に爪先を合わせる';
-    if($('hint').textContent!==hint)$('hint').textContent=hint;
+    const translatedHint = window.arcadeText(hint);
+    if($('hint').textContent!==translatedHint)$('hint').textContent=translatedHint;
   }
   function resize(){
     const w=yard.clientWidth,h=yard.clientHeight;
